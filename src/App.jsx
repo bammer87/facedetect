@@ -3,7 +3,7 @@ import { useState } from "react";
 import Spacebetween from "./components/utility/Spacebetween";
 import Logo from "./components/Logo";
 import Navigation from "./components/nav/Navigation";
-import Main from "./components/utility/main";
+import Main from "./components/utility/Main";
 import Imagelink from "./components/form/Imagelink";
 import Rank from "./components/Rank";
 import Facerecognition from "./components/Facerecognition";
