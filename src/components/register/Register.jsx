@@ -25,18 +25,15 @@ function Register({ onRouteChange, loadUser }) {
       return;
     }
     setErrorMessage("");
-    fetch(
-      "https://sleepy-anchorage-50039-17359d58b596.herokuapp.com/register",
-      {
-        method: "post",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name: name,
-          email: email,
-          password: password,
-        }),
-      }
-    )
+    fetch("https://boehm-face-detect-af470466aec1.herokuapp.com/register", {
+      method: "post",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        name: name,
+        email: email,
+        password: password,
+      }),
+    })
       .then((response) => response.json())
       .then((user) => {
         if (user.id) {

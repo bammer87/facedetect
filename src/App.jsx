@@ -56,7 +56,7 @@ function App() {
     setImgOuput(imageUrl);
     try {
       const response = await fetch(
-        "https://sleepy-anchorage-50039-17359d58b596.herokuapp.com/image",
+        "https://boehm-face-detect-af470466aec1.herokuapp.com/image",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -79,16 +79,13 @@ function App() {
   };
 
   const changeCount = () => {
-    fetch(
-      "https://sleepy-anchorage-50039-17359d58b596.herokuapp.com/imagecount",
-      {
-        method: "put",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          id: user.id,
-        }),
-      }
-    )
+    fetch("https://boehm-face-detect-af470466aec1.herokuapp.com/imagecount", {
+      method: "put",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        id: user.id,
+      }),
+    })
       .then((response) => response.json())
       .then((count) => {
         setUser({ ...user, entries: count });
