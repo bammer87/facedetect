@@ -8,7 +8,7 @@ function Imagelink({ inputChange, changeCount }) {
         <input
           type="text"
           placeholder="Type your URL here"
-          className="bg-gray-600 p-3 rounded-lg w-lg image-input"
+          className="bg-gray-600 p-3 rounded-lg sm:w-xl image-input"
         />
         <button
           onClick={() => {
