@@ -1,0 +1,18 @@
+.face-container {
+  position: relative;
+  display: inline-block;
+  width: 500px; /* Optional: control size */
+}
+
+#inputImage {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.bounding-box {
+  position: absolute;
+  border: 2px solid #00ff00;
+  /* box-shadow: 0 0 5px #00ff00; */
+  pointer-events: none;
+}
